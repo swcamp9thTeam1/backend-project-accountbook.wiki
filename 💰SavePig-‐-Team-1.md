@@ -1,9 +1,12 @@
-# ☑️ 기획
-<img width="1043" alt="스크린샷 2024-08-27 오후 1 58 30" src="https://github.com/user-attachments/assets/9c857960-143e-47ed-b7b5-f3b0da15cbc4">
-<br>
-<img width="1217" alt="스크린샷 2024-08-27 오후 1 57 42" src="https://github.com/user-attachments/assets/059ee054-0094-4fda-ac18-89533060bf63">
+# ☑️ 기획 - Save Pig
+# 세이브 피그
+![표지](https://github.com/user-attachments/assets/c6c58a25-5d6e-4f9f-b6bf-2b798c7ce00b)
 
-<img width="677" alt="스크린샷 2024-08-27 오후 2 02 21" src="https://github.com/user-attachments/assets/f7b07238-bbf6-4647-b7e6-85a2245f5ef7">
+![기획 소개 - 현재 소비 트랜드](https://github.com/user-attachments/assets/fbc6a9a0-d0d1-4d83-babb-5e0cf94beaea)
+
+## • 서비스 차별점
+![서비스 소개 - 차별점](https://github.com/user-attachments/assets/ec29b419-8d11-4cac-bdc7-d528ed459d3c)
+
 
 # ☑️ DDD - Bounded Context
 
