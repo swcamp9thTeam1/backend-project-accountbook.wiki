@@ -2,10 +2,10 @@
 # 세이브 피그
 ![표지](https://github.com/user-attachments/assets/c6c58a25-5d6e-4f9f-b6bf-2b798c7ce00b)
 
-![기획 소개 - 현재 소비 트랜드](https://github.com/user-attachments/assets/fbc6a9a0-d0d1-4d83-babb-5e0cf94beaea)
+![기획 소개 - 현재 소비 트랜드 (1)](https://github.com/user-attachments/assets/e7d68e5d-4d2f-483d-97a9-dd5a161aac40)
 
-## • 서비스 차별점
-![서비스 소개 - 차별점](https://github.com/user-attachments/assets/ec29b419-8d11-4cac-bdc7-d528ed459d3c)
+## • 서비스 소개 및 차별점
+![서비스 소개 - 차별점 (1)](https://github.com/user-attachments/assets/bec35d92-00f3-4b54-b81e-a9c5934a7db0)
 
 
 # ☑️ DDD - Bounded Context
