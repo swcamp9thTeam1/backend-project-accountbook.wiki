@@ -1,6 +1,9 @@
 # ☑️ 기획
-
+<img width="1043" alt="스크린샷 2024-08-27 오후 1 58 30" src="https://github.com/user-attachments/assets/9c857960-143e-47ed-b7b5-f3b0da15cbc4">
 <br>
+<img width="1217" alt="스크린샷 2024-08-27 오후 1 57 42" src="https://github.com/user-attachments/assets/059ee054-0094-4fda-ac18-89533060bf63">
+
+<img width="677" alt="스크린샷 2024-08-27 오후 2 02 21" src="https://github.com/user-attachments/assets/f7b07238-bbf6-4647-b7e6-85a2245f5ef7">
 
 # ☑️ DDD - Bounded Context
 
