@@ -152,7 +152,8 @@ CREATE TABLE asset (
   payment_date INT,
   is_deleted CHAR(1) NOT NULL DEFAULT 'N',
   member_code INT NOT NULL,
-  related_asset_code INT REFERENCES asset(CODE),
+  related_asset_code INT,
+  FOREIGN KEY (related_asset_code) REFERENCES asset (CODE),
   FOREIGN KEY (member_code) REFERENCES member(CODE) ON DELETE CASCADE,
   CHECK (category IN ('M', 'B', 'C', 'CC', 'S', 'L')),
   CHECK (is_deleted IN ('Y', 'N'))
