@@ -185,10 +185,12 @@ CREATE TABLE accbook (
   store_code INT,
   asset_code INT NOT NULL,
   finance_type CHAR(1) NOT NULL,
+  in_asset_code INT,
   FOREIGN KEY (member_code) REFERENCES member(CODE) ON DELETE CASCADE,
   FOREIGN KEY (acc_category_code) REFERENCES acc_category(code),
   FOREIGN KEY (store_code) REFERENCES store(code) ON DELETE SET NULL,
   FOREIGN KEY (asset_code) REFERENCES asset(code),
+  FOREIGN KEY (in_asset_code) REFERENCES asset(code),
   CHECK (is_regular IN ('Y', 'N')),
   CHECK (finance_type IN ('I', 'O', 'T'))
 )ENGINE=INNODB;
