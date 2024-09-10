@@ -181,7 +181,7 @@ CREATE TABLE accbook (
   amount BIGINT NOT NULL,
   is_regular CHAR(1) NOT NULL DEFAULT 'N',
   member_code INT NOT NULL,
-  acc_category_code INT NOT NULL,
+  acc_category_code INT,
   store_code INT,
   asset_code INT NOT NULL,
   finance_type CHAR(1) NOT NULL,
